@@ -42,6 +42,8 @@ src/
     orderService.js
   utils/
     orderMapper.js
+  docs/
+    openapi.js
 scripts/
   init-db.js
 ```
